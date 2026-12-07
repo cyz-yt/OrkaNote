@@ -6,7 +6,7 @@ A Notepad for Windows with tabs that come back after closing, colours for code, 
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaNote/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkanote.php)
 
-Current version: **3.1.2 "Bancha"**
+Current version: **3.2 "Ceylon"**
 
 ## What it does
 
@@ -20,10 +20,12 @@ Current version: **3.1.2 "Bancha"**
 - Find in Files (Ctrl+Shift+F) searches a whole folder with subfolders.
 - Word suggestions after three letters, bookmarks on lines (Ctrl+F2, F2).
 - Colours in CSS and HTML get a little square next to them - click it to pick another colour.
-- Word wrap, zoom, a toolbar with the icons Windows itself uses.
+- A minimap: a small picture of the whole file on the right - click or drag to jump.
+- Coloured brackets: matching pairs get the same colour, a bracket without a pair turns red.
+- Word wrap, zoom, and a toolbar whose icons are built into OrkaNote, so they look the same on Windows 10 and 11.
 
 **Markdown and spelling**
-- A `.md` file shows its finished look next to the text (Ctrl+Shift+M), and the two scroll together.
+- A `.md` file shows its finished look next to the text (Ctrl+Shift+M), and the two scroll together. The preview has its own zoom, a width you can drag and a preview-only mode.
 - Spelling with the dictionaries already in Windows: a red wavy line and suggestions on right click.
 
 **Run your scripts (F9)**
@@ -41,6 +43,7 @@ Current version: **3.1.2 "Bancha"**
 - OrkaNote can sit in "Open with" for text files and add "Edit with OrkaNote" to the right-click menu.
 
 **Light or dark, Windows 11 style - or classic**
+- Buttons, tick boxes, menus and Settings are drawn by OrkaNote itself, with smooth animations you can turn off.
 - The dark theme darkens the whole window: menus, tabs, title bar, scroll bars and dialogs. At first it is the same as Windows - pick the other one in Settings. The classic look gives square menus, tabs and buttons, like Windows 10.
 - Windows in 8 languages: English, Polish, German, Spanish, French, Italian, Portuguese and Ukrainian - or make your own.
 
@@ -48,37 +51,47 @@ Current version: **3.1.2 "Bancha"**
 
 | | |
 |---|---|
-| ![Markdown, dark](screenshots/markdown-dark.png) | ![Spelling](screenshots/spelling.png) |
-| The Markdown preview in the dark theme | Spelling |
+| ![Markdown, dark](screenshots/markdown-dark.png) | ![Dark theme](screenshots/dark-python.png) |
+| The Markdown preview in the dark theme | The dark theme, the minimap and coloured brackets |
+| ![Documentation](screenshots/docs.png) | ![Spelling](screenshots/spelling.png) |
+| Documentation (F1) | Spelling |
 | ![Find in Files](screenshots/find-in-files.png) | ![Colours in CSS](screenshots/css-colours.png) |
 | Find in Files | Colours in CSS |
-| ![Dark theme](screenshots/dark-python.png) | ![Run](screenshots/run.png) |
-| The dark theme | Running a Python script with F9 |
-| ![Tools](screenshots/tools-menu.png) | ![Settings](screenshots/settings.png) |
-| The Tools menu | Settings |
-| ![Classic look](screenshots/classic.png) | |
-| The classic look (3.1.1) | |
+| ![Tools](screenshots/tools-menu.png) | ![Run](screenshots/run.png) |
+| The Tools menu | Running a Python script with F9 |
+| ![Settings](screenshots/settings.png) | ![Classic look](screenshots/classic.png) |
+| Settings | The classic look, square like Windows 10 |
 
 ## Installing
 
-1. Download `OrkaNote-3.1.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+1. Download `OrkaNote-3.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. Have OrkaNote 2.5? Setup finds it and offers to remove it.
 4. **Express** installs everything. **Custom** lets you pick - including **Just the editor**, which leaves out the toolbar, Tools, macros, Run, update checks and problem reports: a plain notepad that never goes online.
 
 **Requirements:** Windows 7 SP1 or newer and .NET Framework 4.7.2 or newer. Windows 10 and 11 already have it.
 
-**Portable:** put an empty `portable.txt` next to `OrkaNote.exe` and the settings and tabs stay next to it.
-
 **Quiet install** (for scripts):
 
 ```
-OrkaNote-3.1.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
+OrkaNote-3.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
 ```
 
 `/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit with OrkaNote", `/updates=no` turns off the update check, `/TYPE=compact` installs just the editor, and `/ALLUSERS` installs for everyone.
 
 Without these switches, an update keeps what is set now.
+
+### Portable version (no setup)
+
+1. Download `OrkaNote-3.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
+3. Run `OrkaNote.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
+
+Settings, open tabs (unsaved ones too) and the log are kept in the `Data` folder next to `OrkaNote.exe`, so the whole program goes wherever the folder goes. Nothing goes to AppData.
+
+- **Updating:** when OrkaNote finds a new version, **Download the Zip** opens the Releases page. Unpack the new zip over the old folder and replace the files - `Data` stays, and so do your settings.
+- **Moving from the installed version:** copy everything from `%APPDATA%\OrkaNote` into `Data`.
+- **Settings in AppData after all:** delete `portable.txt`, and OrkaNote works like the installed version.
 
 ## Keyboard
 
@@ -105,6 +118,16 @@ Without these switches, an update keeps what is set now.
 - **Problem reports:** sent only when you click **Send Report**. You see every line first, and there is none of your text, file names, folders or your Windows user name in it. *Settings > General*
 
 Both can be left out in Setup ("Just the editor").
+
+## Changes in 3.2 "Ceylon"
+
+- A new look: buttons, tick boxes, menus and Settings drawn by OrkaNote itself, the same family look as OrkaPaint. Smooth animations - you can turn them off.
+- A minimap and coloured brackets.
+- Markdown preview: zoom, a preview-only mode, a width you can drag and code blocks that show their language.
+- Documentation (F1) and a log window in the ? menu, and File > Settings (Ctrl+,).
+- Toolbar icons built into the program - the same on Windows 10 and 11.
+- UTF-16 files without a BOM open as text, and a program file (.exe) asks before it opens, read-only.
+- Updates started from OrkaNote install quietly in the background, and OrkaNote starts again by itself.
 
 ## Changes in 3.1.2 "Bancha"
 
