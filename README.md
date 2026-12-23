@@ -6,7 +6,7 @@ A Notepad for Windows with tabs that come back after closing, colours for code, 
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaNote/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkanote.php)
 
-Current version: **3.2 "Ceylon"**
+Current version: **3.2.1 "Ceylon"**
 
 ## What it does
 
@@ -64,7 +64,7 @@ Current version: **3.2 "Ceylon"**
 
 ## Installing
 
-1. Download `OrkaNote-3.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+1. Download `OrkaNote-3.2.1-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. Have OrkaNote 2.5? Setup finds it and offers to remove it.
 4. **Express** installs everything. **Custom** lets you pick - including **Just the editor**, which leaves out the toolbar, Tools, macros, Run, update checks and problem reports: a plain notepad that never goes online.
@@ -74,7 +74,7 @@ Current version: **3.2 "Ceylon"**
 **Quiet install** (for scripts):
 
 ```
-OrkaNote-3.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
+OrkaNote-3.2.1-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
 ```
 
 `/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit with OrkaNote", `/updates=no` turns off the update check, `/TYPE=compact` installs just the editor, and `/ALLUSERS` installs for everyone.
@@ -83,7 +83,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaNote-3.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+1. Download `OrkaNote-3.2.1-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaNote.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
@@ -178,3 +178,4 @@ Written from scratch - everything above is new. From 2.5 only one thing is gone:
 - [OrkaPaint](https://github.com/cyz-yt/OrkaPaint): a drawing program for Windows - a bit more than plain Paint, with layers, selections and effects.
 - [OrkaLinux](https://github.com/cyz-yt/OrkaLinux): a Linux distribution built on Debian 13 with KDE Plasma 6.
 - [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - for getting documents into a virtual machine without VMware Tools.
+- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files and folders to another computer on the same network - you type a 4-digit code and that's it. Encrypted, and nothing goes through the internet.
