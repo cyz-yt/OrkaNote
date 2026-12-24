@@ -166,6 +166,10 @@ A bugfix release for 3.0.
 
 Written from scratch - everything above is new. From 2.5 only one thing is gone: saving as RTF. OrkaNote is a plain text editor now.
 
+## Privacy
+
+OrkaNote has no account, no ads and no tracking. What it sends online, why, and how to switch each thing off is in [PRIVACY.md](PRIVACY.md).
+
 ## Built with
 
 - VB.NET and Windows Forms on .NET Framework 4.7.2
