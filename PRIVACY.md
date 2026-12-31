@@ -1,6 +1,6 @@
 # OrkaNote privacy policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 
 OrkaNote is a notepad made by one person, cyz-yt. It has no account, no ads and no tracking. What you write is yours and stays on your computer. Only two things ever go online, and both are described below.
 
@@ -19,7 +19,7 @@ None of this is sent anywhere by itself. To delete it, uninstall OrkaNote and an
 
 ## What goes online, and why
 
-**Update checks.** When OrkaNote starts, it reads a small version file from my website (cyzs-retroweb.rf.gd) to see if there is a new version. If you choose to update, the installer is downloaded from this GitHub page and checked against its SHA-256 sum. Nothing about you is sent, apart from what any web request carries (your IP address and the program's name and version). Turn it off: Settings > Updates > **Look for a new version when OrkaNote starts**.
+**Update checks.** When OrkaNote starts, it reads a small version file from my website (cyzs-retroweb.rf.gd) to see if there is a new version. If you choose to update, the installer is downloaded from this GitHub page and checked against its SHA-256 sum. Nothing about you is sent, apart from what any web request carries (your IP address and the program's name and version). Turn it off: Settings > Updates > **Check for updates when OrkaNote starts**.
 
 **Markdown preview.** The preview works like a small web page. If your Markdown shows a picture from a web address (`![](https://...)`), that picture is loaded from its server, which sees your IP address - just like opening the page in a browser. Links open in your own browser only when you click them.
 

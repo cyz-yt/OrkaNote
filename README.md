@@ -6,7 +6,7 @@ A Notepad for Windows with tabs that come back after closing, colours for code, 
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaNote/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkanote.php)
 
-Current version: **3.2.2 "Ceylon"**
+Current version: **3.3 "Dimbula"**
 
 ## What it does
 
@@ -34,6 +34,7 @@ Current version: **3.2.2 "Ceylon"**
 
 **Macros and tools**
 - Record what you type (Ctrl+Shift+R) and play it back (Ctrl+Shift+P) - once, several times or to the end of the file.
+- Compare Tabs (Ctrl+Shift+D): two tabs side by side, with everything added, removed or changed marked down to single words. F8 jumps to the next difference.
 - Sort lines, remove duplicates and empty lines, trim spaces, join lines, tabs to spaces, format or minify JSON, Base64, URL encoding, word count.
 
 **Files done right**
@@ -51,6 +52,8 @@ Current version: **3.2.2 "Ceylon"**
 
 | | |
 |---|---|
+| ![Compare Tabs](screenshots/compare-light.png) | ![Compare Tabs, dark](screenshots/compare-dark.png) |
+| Compare Tabs (Ctrl+Shift+D) - new in 3.3 | The same in the dark theme |
 | ![Markdown, dark](screenshots/markdown-dark.png) | ![Dark theme](screenshots/dark-python.png) |
 | The Markdown preview in the dark theme | The dark theme, the minimap and coloured brackets |
 | ![Documentation](screenshots/docs.png) | ![Spelling](screenshots/spelling.png) |
@@ -64,7 +67,7 @@ Current version: **3.2.2 "Ceylon"**
 
 ## Installing
 
-1. Download `OrkaNote-3.2.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+1. Download `OrkaNote-3.3-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. Have OrkaNote 2.5? Setup finds it and offers to remove it.
 4. **Express** installs everything. **Custom** lets you pick - including **Just the editor**, which leaves out the toolbar, Tools, macros, Run, update checks and problem reports: a plain notepad that never goes online.
@@ -74,7 +77,7 @@ Current version: **3.2.2 "Ceylon"**
 **Quiet install** (for scripts):
 
 ```
-OrkaNote-3.2.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
+OrkaNote-3.3-setup.exe /SILENT /CURRENTUSER /openwith=yes /updates=yes /theme=dark
 ```
 
 `/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit with OrkaNote", `/updates=no` turns off the update check, `/TYPE=compact` installs just the editor, and `/ALLUSERS` installs for everyone.
@@ -83,7 +86,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaNote-3.2.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
+1. Download `OrkaNote-3.3-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaNote/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaNote.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
@@ -102,6 +105,8 @@ Settings, open tabs (unsaved ones too) and the log are kept in the `Data` folder
 | Ctrl+O, Ctrl+S, Ctrl+Shift+S | Open, save, save as |
 | Ctrl+F, Ctrl+H, F3 | Find, replace, find next |
 | Ctrl+Shift+F | Find in Files |
+| Ctrl+Shift+D | Compare two tabs |
+| F8, Shift+F8 | Next and previous difference while comparing |
 | Ctrl+Shift+M | Markdown preview |
 | Ctrl+F2, F2 | Bookmark a line, jump to the next one |
 | Ctrl+G | Go to line |
@@ -118,6 +123,13 @@ Settings, open tabs (unsaved ones too) and the log are kept in the `Data` folder
 - **Problem reports:** sent only when you click **Send Report**. You see every line first, and there is none of your text, file names, folders or your Windows user name in it. *Settings > General*
 
 Both can be left out in Setup ("Just the editor").
+
+## Changes in 3.3 "Dimbula"
+
+- Compare Tabs (Ctrl+Shift+D): two tabs side by side, with the differences marked down to single words.
+- Settings, About, updates, messages and reports are now the same windows as in OrkaPaint, and the light or dark look changes right away while you pick it.
+- Fixed: with two monitors the ? menu opened on the other one, and Undo and Redo looked active with nothing to undo.
+- Developer mode has its own menu and a small panel (F12).
 
 ## Changes in 3.2 "Ceylon"
 
@@ -182,4 +194,4 @@ OrkaNote has no account, no ads and no tracking. What it sends online, why, and 
 - [OrkaPaint](https://github.com/cyz-yt/OrkaPaint): a drawing program for Windows - a bit more than plain Paint, with layers, selections and effects.
 - [OrkaLinux](https://github.com/cyz-yt/OrkaLinux): a Linux distribution built on Debian 13 with KDE Plasma 6.
 - [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - for getting documents into a virtual machine without VMware Tools.
-- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files and folders to another computer on the same network - you type a 4-digit code and that's it. Encrypted, and nothing goes through the internet.
+- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files, folders and text to another computer on the same network with a 4-digit code, or to a phone with a QR code. Nothing goes through the internet.
